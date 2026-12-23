@@ -1,0 +1,5 @@
+asset_id,device_type,hostname,operating_system,status
+LAB-001,notebook,lab-win-01,Windows 11,active
+LAB-002,desktop,lab-win-02,Windows 11,active
+LAB-003,notebook,lab-lnx-03,Ubuntu,maintenance
+LAB-004,desktop,lab-win-04,Windows 10,retired

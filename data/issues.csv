@@ -1,0 +1,7 @@
+issue_id,asset_id,category,scope,description
+INC-001,LAB-001,network,single,No connection on one synthetic workstation
+INC-002,LAB-002,windows,single,Application error after update
+INC-003,LAB-001,network,multiple,Several fictional clients report unreachable internal service
+INC-004,LAB-003,hardware,single,Device not powering on during maintenance
+INC-005,LAB-999,access,single,Unknown device needs access review
+INC-006,LAB-002,security,single,Unexpected security alert on lab machine
